@@ -18,6 +18,7 @@ export default function Reveal({ children, delay = 0, y = 48, className = "" }: 
     <div className={`h-full ${masked ? "overflow-hidden" : ""} ${className}`}>
       <motion.div
         className="h-full"
+        style={{ willChange: "transform, opacity" }}
         initial={{ opacity: 0, y }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, margin: "-80px" }}

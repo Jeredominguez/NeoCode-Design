@@ -33,6 +33,7 @@ export default function RevealLine({
     <span className={`block overflow-hidden ${className}`}>
       <motion.span
         className="block"
+        style={{ willChange: "transform, opacity" }}
         initial={{ y: 60, opacity: 0 }}
         transition={{ duration: 0.85, delay, ease: EASE_OUT_EXPO }}
         {...motionProps}
