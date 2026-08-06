@@ -61,8 +61,8 @@ export default function Hero() {
             </motion.span>
 
             <h1 className="mt-6 font-heading text-4xl font-bold leading-[1.05] text-white sm:text-6xl md:text-7xl">
-              <RevealLine delay={0.25}>Llevamos tu negocio</RevealLine>
-              <RevealLine delay={0.38}>
+              <RevealLine trigger="mount" delay={0.25}>Llevamos tu negocio</RevealLine>
+              <RevealLine trigger="mount" delay={0.38}>
                 <span className="bg-gradient-to-r from-neo-cyan via-neo-blue to-neo-violet bg-clip-text text-transparent text-glow">
                   al futuro digital.
                 </span>
